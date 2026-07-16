@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bossplaya Image — Maison de Production Audiovisuelle & Agence de Communication Premium</title>
+  <meta name="description" content="Bossplaya Image est une maison de production cinématographique de luxe et une agence de communication avec plus de 10 ans d'expérience dans la réalisation de campagnes présidentielles, de publicités commerciales et d'histoires visuelles primées.">
+  
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="Bossplaya Image — Maison de Production Audiovisuelle & Agence de Communication Premium">
+  <meta property="og:description" content="Excellence cinématographique et direction créative. 10+ années de campagnes de prestige, de publicités de luxe et de documentaires.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts - Outfit for headlines, Inter for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Smooth Scrolling Container -->
+  <div id="scroll-wrapper">
+
+    <!-- Ambient Grid & Moving Light Reflection Background -->
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="light-reflection reflection-1"></div>
+      <div class="light-reflection reflection-2"></div>
+      <svg class="abstract-waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" fill="none">
+        <path d="M-100,200 C300,100 500,400 900,250 C1300,100 1500,300 1700,200" stroke="rgba(201, 164, 106, 0.08)" stroke-width="1.5" />
+        <path d="M-50,350 C400,250 600,550 1000,300 C1400,200 1600,450 1800,350" stroke="rgba(17, 17, 17, 0.03)" stroke-width="1" />
+      </svg>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="main-nav">
+      <div class="nav-container">
+        <a href="#" class="logo" id="nav-logo" aria-label="Bossplaya Image Accueil">
+          <span>BOSSPLAYA</span><span class="gold-dot">IMAGE</span>
+        </a>
+        
+        <nav class="nav-links" id="nav-menu" role="navigation" aria-label="Navigation Principale">
+          <a href="#hero" class="nav-link active">Accueil</a>
+          <a href="#about" class="nav-link">À Propos</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#portfolio" class="nav-link">Portfolio</a>
+          <a href="#clients" class="nav-link">Clients</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        
+        <div class="nav-cta">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Basculer le mode nuit">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none; width: 20px; height: 20px; cursor: pointer;"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 20px; height: 20px; cursor: pointer;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <a href="#contact" class="btn btn-primary btn-nav btn-contact-cta" id="nav-cta-talk">Discutons</a>
+        </div>
+        
+        <button class="mobile-toggle" id="mobile-nav-toggle" aria-label="Basculer le menu de navigation" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-menu" id="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav-links">
+        <a href="#hero" class="mobile-link">Accueil</a>
+        <a href="#about" class="mobile-link">À Propos</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#portfolio" class="mobile-link">Portfolio</a>
+        <a href="#clients" class="mobile-link">Clients</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-contact-cta mt-8 w-full justify-center">Discutons</a>
+      </nav>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section" aria-label="Introduction Cinématographique Bossplaya Image">
+        <div class="hero-container">
+          <!-- Huge Background Typography -->
+          <div class="hero-bg-text-wrapper">
+            <h1 class="hero-bg-title">BOSSPLAYA</h1>
+          </div>
+          
+          <!-- Floating Camera Showcase Container -->
+          <div class="hero-visual-wrapper" id="hero-cam-container">
+            <img src="assets/img/hero-camera.png" alt="Caméra Cinéma Professionnelle RED V-Raptor Flottante" class="hero-camera-img" id="hero-cam-img">
+            <div class="camera-shadow" id="hero-cam-shadow"></div>
+            <div class="camera-lens-glare"></div>
+          </div>
+          
+          <!-- Hero Foreground Content -->
+          <div class="hero-content">
+            <p class="hero-eyebrow">AURA DE PRESTIGE</p>
+            <h2 class="hero-subtitle">
+              NOUS NE CRÉONS PAS DES VIDÉOS.<br>
+              <span class="gold-gradient-text">NOUS CRÉONS DE L'IMPACT.</span>
+            </h2>
+            
+            <div class="hero-actions">
+              <a href="#portfolio" class="btn btn-primary" id="hero-cta-work">Voir Notre Travail</a>
+              <a href="#contact" class="btn btn-secondary btn-contact-cta" id="hero-cta-talk">Discutons</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Scroll Down indicator -->
+        <div class="scroll-indicator" aria-hidden="true">
+          <span class="scroll-text">FAITES DÉFILER POUR DÉCOUVRIR</span>
+          <div class="scroll-line-container">
+            <div class="scroll-line"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section scroll-section">
+        <div class="section-container">
+          <header class="section-header text-center">
+            <p class="section-eyebrow">NOTRE HÉRITAGE</p>
+            <h2 class="section-title">10 ANS D'EXCELLENCE CINÉMATOGRAPHIQUE</h2>
+            <p class="section-subtitle">Nous créons des histoires qui touchent le public et définissent les marchés.</p>
+          </header>
+          
+          <div class="about-grid">
+            <div class="about-story-col">
+              <h3 class="story-heading">Nous façonnons la perception grâce au prestige visuel.</h3>
+              <p class="story-paragraph">
+                Depuis plus d'une décennie, Bossplaya Image se situe à l'intersection de l'art cinématographique et de la stratégie de communication. Fondée comme un sanctuaire créatif haut de gamme, nous sommes spécialisés dans la communication visuelle à fort enjeu, les publicités premium et les œuvres narratives audacieuses.
+              </p>
+              <p class="story-paragraph">
+                Notre héritage s'étend des campagnes présidentielles nationales, aux lancements de marques de luxe, en passant par des documentaires internationaux et des clips musicaux culturels. Nous combinons des infrastructures de caméras de pointe avec une stratégie psychologique profonde, garantissant que chaque image génère un impact commercial et politique.
+              </p>
+              
+              <!-- Tag Pill List -->
+              <div class="about-tags" aria-label="Nos Spécialités">
+                <span class="tag-pill">Campagnes Politiques</span>
+                <span class="tag-pill">Publicité Commerciale</span>
+                <span class="tag-pill">Clips Musicaux</span>
+                <span class="tag-pill">Films d'Entreprise</span>
+                <span class="tag-pill">Documentaires</span>
+                <span class="tag-pill">Stratégie de Marque</span>
+                <span class="tag-pill">Storytelling Visuel</span>
+              </div>
+            </div>
+            
+            <div class="about-stats-col">
+              <div class="stats-grid">
+                <div class="stat-card">
+                  <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                  <span class="stat-label">Années d'Expérience</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+                  <span class="stat-label">Projets Livrés</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-number" data-target="100">0</span><span class="stat-plus">+</span>
+                  <span class="stat-label">Marques Partenaires</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="services-section scroll-section">
+        <div class="section-container">
+          <header class="section-header text-center">
+            <p class="section-eyebrow">COMPÉTENCES</p>
+            <h2 class="section-title">NOS SERVICES DE PRODUCTION</h2>
+            <p class="section-subtitle">Des compétences en communication et en cinématographie globales, conçues pour une clientèle d'élite.</p>
+          </header>
+          
+          <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card reveal-item">
+              <div class="service-icon-wrapper">
+                <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M23 7l-7 5 7 5V7z" />
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                </svg>
+              </div>
+              <h3 class="service-card-title">Production Vidéo</h3>
+              <p class="service-card-desc">Création cinématographique de bout en bout, scénarisation, casting et réalisation utilisant des configurations de caméras haut de gamme RED et ARRI.</p>
+            </div>
+            
+            <!-- Service 2 -->
+            <div class="service-card reveal-item">
+              <div class="service-icon-wrapper">
+                <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+              </div>
+              <h3 class="service-card-title">Publicité Commerciale</h3>
+              <p class="service-card-desc">Direction de campagne stratégique et publicités de marques de luxe conçues pour capter l'intérêt et convertir des publics premium.</p>
+            </div>
+            
+            <!-- Service 3 -->
+            <div class="service-card reveal-item">
+              <div class="service-icon-wrapper">
+                <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M9 18V5l12-2v13" />
+                  <circle cx="6" cy="18" r="3" />
+                  <circle cx="18" cy="16" r="3" />
+                </svg>
+              </div>
+              <h3 class="service-card-title">Clips Musicaux</h3>
+              <p class="service-card-desc">Représentations visuelles atmosphériques et conceptuelles pour des artistes de premier plan, générant un engagement massif en streaming.</p>
+            </div>
+            
+            <!-- Service 4 -->
+            <div class="service-card reveal-item">
+              <div class="service-icon-wrapper">
+                <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  <path d="M2 12h20" />
+                </svg>
+              </div>
+              <h3 class="service-card-title">Campagnes Politiques</h3>
+              <p class="service-card-desc">Stratégie politique à fort enjeu, design médiatique, conception de discours et communication d'État pour façonner la perception des électeurs.</p>
+            </div>
+            
+            <!-- Service 5 -->
+            <div class="service-card reveal-item">
+              <div class="service-icon-wrapper">
+                <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                </svg>
+              </div>
+              <h3 class="service-card-title">Stratégie de Marque</h3>
+              <p class="service-card-desc">Planification de l'identité visuelle, narration de marque et structures de positionnement pour élever votre maison à un statut de luxe.</p>
+            </div>
+            
+            <!-- Service 6 -->
+            <div class="service-card reveal-item">
+              <div class="service-icon-wrapper">
+                <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                  <line x1="12" y1="22.08" x2="12" y2="12" />
+                </svg>
+              </div>
+              <h3 class="service-card-title">Post-Production</h3>
+              <p class="service-card-desc">Ingénierie sonore de précision, étalonnage des couleurs de luxe, rendu spatial et graphismes animés sophistiqués.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cinematic Gallery Section (Horizontal Scroll Panned by GSAP) -->
+      <section id="portfolio" class="gallery-pinned-section">
+        <div class="gallery-scroll-container" id="gallery-pin-wrapper">
+          <div class="gallery-header-sticky">
+            <div class="gallery-header-content">
+              <p class="section-eyebrow">ŒUVRES SÉLECTIONNÉES</p>
+              <h2 class="section-title">ARCHIVES CINÉMATOGRAPHIQUES</h2>
+              <p class="section-subtitle">Balayez ou faites défiler pour explorer nos dernières productions haut de gamme.</p>
+            </div>
+          </div>
+          
+          <!-- Gallery Horizontal Track -->
+          <div class="gallery-horizontal-track" id="gallery-track">
+            <!-- Card 1 -->
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <img src="assets/img/gallery-commercial.png" alt="Tournage commercial d'une Hypercar de luxe" class="gallery-img">
+                <div class="gallery-card-overlay">
+                  <div class="gallery-card-meta">
+                    <span class="gallery-category">PUBLICITÉ COMMERCIALE</span>
+                    <h3 class="gallery-card-title">Publicité Hypercar Valkyrie</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <img src="assets/img/gallery-music.png" alt="Plateau de tournage de clip musical à haute production" class="gallery-img">
+                <div class="gallery-card-overlay">
+                  <div class="gallery-card-meta">
+                    <span class="gallery-category">CLIP MUSICAL</span>
+                    <h3 class="gallery-card-title">Clip Musical Esthétique Néon</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <img src="assets/img/gallery-drone.png" alt="Prise de vue panoramique par drone d'une route de montagne" class="gallery-img">
+                <div class="gallery-card-overlay">
+                  <div class="gallery-card-meta">
+                    <span class="gallery-category">CINÉMATOGRAPHIE PAR DRONE</span>
+                    <h3 class="gallery-card-title">Survol de Sommets Montagneux</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Card 4 -->
+            <div class="gallery-card">
+              <div class="gallery-img-wrapper">
+                <img src="assets/img/gallery-political.png" alt="Installation de diffusion pour interview politique" class="gallery-img">
+                <div class="gallery-card-overlay">
+                  <div class="gallery-card-meta">
+                    <span class="gallery-category">CAMPAGNE POLITIQUE</span>
+                    <h3 class="gallery-card-title">Série d'Interviews Présidentielles</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Showreel Section -->
+      <section id="showreel" class="showreel-section">
+        <div class="showreel-parallax-bg" id="showreel-bg"></div>
+        <div class="showreel-overlay"></div>
+        
+        <div class="showreel-content">
+          <p class="showreel-eyebrow">VERSION DU RÉALISATEUR</p>
+          <h2 class="showreel-title">LE SHOWREEL 2026</h2>
+          <p class="showreel-desc">Découvrez notre vision en mouvement. Une vitrine d'histoires, de campagnes et de plans cinématographiques.</p>
+          
+          <button class="play-btn-wrapper" id="play-reel-btn" aria-label="Jouer la vidéo Showreel en vedette">
+            <div class="play-btn-pulse"></div>
+            <div class="play-btn">
+              <svg class="play-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 5v14l11-7z" fill="currentColor"/>
+              </svg>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Lightbox Video Modal -->
+      <div class="lightbox-modal" id="video-lightbox" aria-hidden="true" role="dialog" aria-label="Modal Showreel Cinématographique">
+        <button class="lightbox-close" id="lightbox-close-btn" aria-label="Fermer le modal Lightbox">&times;</button>
+        <div class="lightbox-content">
+          <!-- Premium fallback video loop or standard embedding -->
+          <iframe id="lightbox-iframe" src="" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- Why Choose Us Section -->
+      <section id="why-choose-us" class="why-section scroll-section">
+        <div class="section-container">
+          <header class="section-header text-center">
+            <p class="section-eyebrow">LE STANDARD</p>
+            <h2 class="section-title">POURQUOI L'ÉLITE NOUS CHOISIT</h2>
+            <p class="section-subtitle">Nous nous engageons aux normes de qualité les plus élevées dans le paysage audiovisuel mondial.</p>
+          </header>
+          
+          <div class="timeline-container">
+            <div class="timeline-line">
+              <div class="timeline-progress" id="timeline-scroll-progress"></div>
+            </div>
+            
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item reveal-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content-box">
+                <span class="timeline-num">01</span>
+                <h3 class="timeline-heading">Plus de 10 ans d'Héritage</h3>
+                <p class="timeline-desc">Plus d'une décennie de présence continue dans les industries du luxe, de la politique et des productions à gros budget. Nous offrons une fiabilité absolue.</p>
+              </div>
+            </div>
+            
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item reveal-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content-box">
+                <span class="timeline-num">02</span>
+                <h3 class="timeline-heading">Savoir-Faire Créatif</h3>
+                <p class="timeline-desc">Nos réalisateurs maîtrisent la psychologie visuelle, concevant des publicités et des campagnes qui laissent des impacts indélébiles.</p>
+              </div>
+            </div>
+            
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item reveal-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content-box">
+                <span class="timeline-num">03</span>
+                <h3 class="timeline-heading">Art Digne de Récompenses</h3>
+                <p class="timeline-desc">Notre production visuelle récolte régulièrement des prix et des distinctions pour la composition, la structure narrative et l'éclairage.</p>
+              </div>
+            </div>
+            
+            <!-- Timeline Item 4 -->
+            <div class="timeline-item reveal-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content-box">
+                <span class="timeline-num">04</span>
+                <h3 class="timeline-heading">Infrastructure Avancée</h3>
+                <p class="timeline-desc">Nous possédons et déployons des drones RED Raptor, ARRI Alexa et Inspire haut de gamme. La perfection technique absolue est non négociable.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Client Logos Scrolling Marquee -->
+      <section id="clients" class="marquee-section">
+        <div class="marquee-intro">
+          <p class="marquee-subtitle">LA CONFIANCE DES MARQUES DE CLASSE MONDIALE</p>
+        </div>
+        
+        <div class="marquee-wrapper">
+          <div class="marquee-track">
+            <!-- Brand 1: Apple style -->
+            <div class="brand-logo-card logo-apple">
+              <svg class="brand-logo-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C3.8 16.38 4.15 8.85 8.4 8.52c1.33.1 2.27.76 2.92.76.66 0 1.83-.88 3.5-.7 1.4.07 2.47.58 3.03 1.34-2.87 1.73-2.14 5.5.64 6.64-1.28 3.12-2.92 6.13-4.94 6.72M14.94 5.7c1.1-1.34.72-3.15.54-3.7.18 0 2 .1 3 1.25.96 1.09.83 2.9.83 2.9-.2 0-2.05-.18-3.07-1.45"/>
+              </svg>
+              <span class="brand-logo-name">APPLE</span>
+            </div>
+            <!-- Brand 2: Porsche style -->
+            <div class="brand-logo-card logo-porsche">
+              <svg class="brand-logo-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 22h20L12 2zm0 4l6.4 12.8H5.6L12 6z"/>
+              </svg>
+              <span class="brand-logo-name">PORSCHE</span>
+            </div>
+            <!-- Brand 3: Aesop style -->
+            <div class="brand-logo-card logo-aesop">
+              <span class="brand-logo-text">Aesop</span>
+            </div>
+            <!-- Brand 4: RED Digital style -->
+            <div class="brand-logo-card logo-red">
+              <span class="brand-logo-text">R E D</span>
+            </div>
+            <!-- Brand 5: Leica style -->
+            <div class="brand-logo-card logo-leica">
+              <span class="brand-logo-text font-serif italic font-bold">Leica</span>
+            </div>
+            <!-- Brand 6: DJI style -->
+            <div class="brand-logo-card logo-dji">
+              <span class="brand-logo-text">DJI</span>
+            </div>
+            <!-- Brand 7: Devialet style -->
+            <div class="brand-logo-card logo-devialet">
+              <span class="brand-logo-text">DEVIALET</span>
+            </div>
+            
+            <!-- Duplicates for Infinite Loop -->
+            <div class="brand-logo-card logo-apple">
+              <svg class="brand-logo-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C3.8 16.38 4.15 8.85 8.4 8.52c1.33.1 2.27.76 2.92.76.66 0 1.83-.88 3.5-.7 1.4.07 2.47.58 3.03 1.34-2.87 1.73-2.14 5.5.64 6.64-1.28 3.12-2.92 6.13-4.94 6.72M14.94 5.7c1.1-1.34.72-3.15.54-3.7.18 0 2 .1 3 1.25.96 1.09.83 2.9.83 2.9-.2 0-2.05-.18-3.07-1.45"/>
+              </svg>
+              <span class="brand-logo-name">APPLE</span>
+            </div>
+            <div class="brand-logo-card logo-porsche">
+              <svg class="brand-logo-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 22h20L12 2zm0 4l6.4 12.8H5.6L12 6z"/>
+              </svg>
+              <span class="brand-logo-name">PORSCHE</span>
+            </div>
+            <div class="brand-logo-card logo-aesop">
+              <span class="brand-logo-text">Aesop</span>
+            </div>
+            <div class="brand-logo-card logo-red">
+              <span class="brand-logo-text">R E D</span>
+            </div>
+            <div class="brand-logo-card logo-leica">
+              <span class="brand-logo-text font-serif italic font-bold">Leica</span>
+            </div>
+            <div class="brand-logo-card logo-dji">
+              <span class="brand-logo-text">DJI</span>
+            </div>
+            <div class="brand-logo-card logo-devialet">
+              <span class="brand-logo-text">DEVIALET</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="testimonials-section scroll-section">
+        <div class="section-container">
+          <header class="section-header text-center">
+            <p class="section-eyebrow">RÉPUTATION</p>
+            <h2 class="section-title">CE QUE DISENT NOS COLLABORATEURS</h2>
+            <p class="section-subtitle">Lisez les témoignages de campagnes politiques, de marques mondiales et de réalisateurs.</p>
+          </header>
+          
+          <div class="testimonial-slider-container">
+            <div class="testimonial-track" id="testimonial-track">
+              <!-- Testimonial 1 -->
+              <div class="testimonial-slide active">
+                <div class="testimonial-glass-card">
+                  <span class="quote-mark">“</span>
+                  <p class="testimonial-quote">
+                    Bossplaya Image a transformé le récit de notre campagne. Leur capacité à livrer un prestige visuel cinématographique sous une immense pression de temps a été un atout critique.
+                  </p>
+                  <div class="testimonial-author">
+                    <h4 class="author-name">Jean-Baptiste Durand</h4>
+                    <p class="author-role">Directeur des Médias, Campagne Présidentielle</p>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Testimonial 2 -->
+              <div class="testimonial-slide">
+                <div class="testimonial-glass-card">
+                  <span class="quote-mark">“</span>
+                  <p class="testimonial-quote">
+                    L'infrastructure de leur équipement est de classe mondiale, mais c'est leur œil stratégique et leur direction créative qui les distinguent vraiment. Un véritable chef-d'œuvre de publicité.
+                  </p>
+                  <div class="testimonial-author">
+                    <h4 class="author-name">Clara Mendonça</h4>
+                    <p class="author-role">VP du Marketing, Aurum Luxury Goods</p>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Testimonial 3 -->
+              <div class="testimonial-slide">
+                <div class="testimonial-glass-card">
+                  <span class="quote-mark">“</span>
+                  <p class="testimonial-quote">
+                    Les séquences de drones et les effets visuels qu'ils ont rendus pour notre clip musical ont élevé la production aux standards du cinéma. Bossplaya est le standard premium.
+                  </p>
+                  <div class="testimonial-author">
+                    <h4 class="author-name">Marcus Sterling</h4>
+                    <p class="author-role">Producteur Exécutif, Zenith Records</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Controls -->
+            <div class="slider-controls" aria-label="Contrôles du Slider">
+              <button class="slider-btn prev-btn" id="slider-prev-btn" aria-label="Témoignage Précédent">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <div class="slider-dots" id="slider-indicator-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <button class="slider-btn next-btn" id="slider-next-btn" aria-label="Témoignage Suivant">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Section -->
+      <section id="process" class="process-section scroll-section">
+        <div class="section-container">
+          <header class="section-header text-center">
+            <p class="section-eyebrow">PROCESSUS</p>
+            <h2 class="section-title">LE CHEMIN VERS LE PRESTIGE</h2>
+            <p class="section-subtitle">Comment nous orchestrons les productions, du brief conceptuel à la livraison cinématographique finale.</p>
+          </header>
+          
+          <div class="process-grid">
+            <!-- Card 1 -->
+            <div class="process-card reveal-item">
+              <div class="process-step">01</div>
+              <h3 class="process-card-title">Découverte</h3>
+              <p class="process-card-desc">Immersion profonde dans vos objectifs stratégiques. Nous définissons la psychologie du public cible, les objectifs de la campagne et les cadres de référence visuels.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="process-card reveal-item">
+              <div class="process-step">02</div>
+              <h3 class="process-card-title">Direction Créative</h3>
+              <p class="process-card-desc">Création de storyboards, scénarisation, construction d'univers visuels et rédaction de concepts qui verrouillent le récit de prestige avant le tournage.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="process-card reveal-item">
+              <div class="process-step">03</div>
+              <h3 class="process-card-title">Production</h3>
+              <p class="process-card-desc">Photographie principale, déploiement des plateformes RED et ARRI, capture par drone aérien et enregistrement audio précis sous une direction experte.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="process-card reveal-item">
+              <div class="process-step">04</div>
+              <h3 class="process-card-title">Post-Production</h3>
+              <p class="process-card-desc">Étalonnage sophistiqué des couleurs, design sonore, orchestration musicale et raffinement visuel pour générer une texture cinématographique.</p>
+            </div>
+            <!-- Card 5 -->
+            <div class="process-card reveal-item">
+              <div class="process-step">05</div>
+              <h3 class="process-card-title">Livraison</h3>
+              <p class="process-card-desc">Masters à haute bande passante livrés aux côtés de coupes sociales personnalisées et de packages de métadonnées prêts pour un lancement mondial.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section id="contact" class="cta-section">
+        <div class="cta-glow" aria-hidden="true"></div>
+        <div class="section-container">
+          <div class="cta-content text-center">
+            <h2 class="cta-massive-title">
+              CRÉONS<br>
+              <span class="gold-gradient-text">QUELQUE CHOSE D'INOUBLIABLE.</span>
+            </h2>
+            <p class="cta-subtitle">Contactez-nous aujourd'hui pour planifier un briefing créatif confidentiel.</p>
+            
+            <div class="cta-action-wrapper">
+              <a href="#contact" class="btn btn-primary btn-lg btn-contact-cta" id="final-cta-talk">Discutons</a>
+            </div>
+          </div>
+          
+          <!-- Structured Contact Info Block -->
+          <div class="contact-details-wrapper">
+            <div class="contact-grid">
+              <div class="contact-card">
+                <span class="contact-label">APPEL DIRECT</span>
+                <a href="tel:+1300267775" class="contact-value" id="contact-phone-direct">+1 (300) BOSSPLAYA</a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-label">DEMANDES PAR EMAIL</span>
+                <a href="mailto:prestige@bossplayaimage.com" class="contact-value" id="contact-email-direct">prestige@bossplayaimage.com</a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-label">ADRESSE DU STUDIO</span>
+                <span class="contact-value">85 Avenue Montaigne, 75008 Paris, France</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="section-container">
+        <div class="footer-top">
+          <div class="footer-brand-col">
+            <a href="#" class="logo footer-logo">
+              <span>BOSSPLAYA</span><span class="gold-dot">IMAGE</span>
+            </a>
+            <p class="footer-tagline">Agence de prestige cinématographique et de communication stratégique depuis 2016.</p>
+          </div>
+          
+          <div class="footer-links-col">
+            <h4 class="footer-heading">NAVIGATION</h4>
+            <ul class="footer-list">
+              <li><a href="#hero">Accueil</a></li>
+              <li><a href="#about">À Propos</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#clients">Clients</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-links-col">
+            <h4 class="footer-heading">MÉDIAS SOCIAUX</h4>
+            <ul class="footer-list">
+              <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p class="copyright">&copy; 2026 Bossplaya Image. Tous droits réservés. Créé avec élégance cinématographique.</p>
+          <div class="footer-legal-links">
+            <a href="#">Politique de Confidentialité</a>
+            <a href="#">Conditions de Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- CDN Script Dependencies -->
+  <!-- Lenis for Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+  <!-- GSAP and ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <!-- Interactive Application Code -->
+  <script src="app.js"></script>
+</body>
+</html>
