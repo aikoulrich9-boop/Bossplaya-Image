@@ -145,7 +145,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // --- Hero Background Carousel ---
   const heroSlides = document.querySelectorAll(".hero-slide");
-  if (heroSlides.length > 0) {
+  const heroSlidesWrapper = document.getElementById("hero-slides-wrapper");
+  if (heroSlides.length > 0 && heroSlidesWrapper) {
     let currentHeroSlide = 0;
     const slideInterval = 5000; // 5 seconds per slide
 
@@ -153,6 +154,9 @@ document.addEventListener("DOMContentLoaded", () => {
       heroSlides[currentHeroSlide].classList.remove("active");
       currentHeroSlide = (currentHeroSlide + 1) % heroSlides.length;
       heroSlides[currentHeroSlide].classList.add("active");
+      
+      const translatePercentage = currentHeroSlide * -16.6666;
+      heroSlidesWrapper.style.transform = `translateX(${translatePercentage}%)`;
     }
 
     setInterval(nextHeroSlide, slideInterval);

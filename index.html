@@ -17,7 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
   
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=1.1">
+  <link rel="stylesheet" href="style.css?v=1.2">
 </head>
 <body>
 
@@ -84,12 +84,26 @@
       <section id="hero" class="hero-section" aria-label="Introduction Cinématographique Bossplaya Image">
         <!-- Background Carousel -->
         <div class="hero-carousel" aria-hidden="true">
-          <div class="hero-slide active" style="background-image: url('assets/img/hero-1.png');"></div>
-          <div class="hero-slide" style="background-image: url('assets/img/hero-2.png');"></div>
-          <div class="hero-slide" style="background-image: url('assets/img/hero-3.png');"></div>
-          <div class="hero-slide" style="background-image: url('assets/img/hero-4.png');"></div>
-          <div class="hero-slide" style="background-image: url('assets/img/hero-5.png');"></div>
-          <div class="hero-slide" style="background-image: url('assets/img/hero-6.png');"></div>
+          <div class="hero-slides-wrapper" id="hero-slides-wrapper">
+            <div class="hero-slide active">
+              <div class="hero-slide-bg" style="background-image: url('assets/img/hero-1.png');"></div>
+            </div>
+            <div class="hero-slide">
+              <div class="hero-slide-bg" style="background-image: url('assets/img/hero-2.png');"></div>
+            </div>
+            <div class="hero-slide">
+              <div class="hero-slide-bg" style="background-image: url('assets/img/hero-3.png');"></div>
+            </div>
+            <div class="hero-slide">
+              <div class="hero-slide-bg" style="background-image: url('assets/img/hero-4.png');"></div>
+            </div>
+            <div class="hero-slide">
+              <div class="hero-slide-bg" style="background-image: url('assets/img/hero-5.png');"></div>
+            </div>
+            <div class="hero-slide">
+              <div class="hero-slide-bg" style="background-image: url('assets/img/hero-6.png');"></div>
+            </div>
+          </div>
           <div class="hero-overlay"></div>
         </div>
 
@@ -698,6 +712,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   
   <!-- Interactive Application Code -->
-  <script src="app.js?v=1.1"></script>
+  <script src="app.js?v=1.2"></script>
 </body>
 </html>
