@@ -143,75 +143,19 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  // --- Floating Camera Setup (CSS/JS Compound Float) ---
-  const camContainer = document.getElementById("hero-cam-container");
-  const camImg = document.getElementById("hero-cam-img");
-  const camShadow = document.getElementById("hero-cam-shadow");
+  // --- Hero Background Carousel ---
+  const heroSlides = document.querySelectorAll(".hero-slide");
+  if (heroSlides.length > 0) {
+    let currentHeroSlide = 0;
+    const slideInterval = 5000; // 5 seconds per slide
 
-  if (camImg && typeof gsap !== "undefined" && !prefersReducedMotion) {
-    // Slow baseline float loop
-    gsap.to(camImg, {
-      y: "-=12",
-      duration: 3,
-      repeat: -1,
-      yoyo: true,
-      ease: "power1.inOut",
-    });
-
-    // 3D Parallax Shift on Mouse Move
-    if (camContainer) {
-      camContainer.addEventListener("mousemove", (e) => {
-        const rect = camContainer.getBoundingClientRect();
-        const x = e.clientX - rect.left - rect.width / 2;
-        const y = e.clientY - rect.top - rect.height / 2;
-
-        const rotateY = (x / rect.width) * 28;
-        const rotateX = -(y / rect.height) * 28;
-        const transX = (x / rect.width) * 24;
-        const transY = (y / rect.height) * 24;
-
-        gsap.to(camImg, {
-          rotateX: rotateX,
-          rotateY: rotateY,
-          x: transX,
-          y: transY,
-          duration: 0.6,
-          ease: "power2.out",
-          overwrite: "auto",
-        });
-
-        if (camShadow) {
-          gsap.to(camShadow, {
-            x: transX * 0.7,
-            scale: 1 - Math.abs(y / rect.height) * 0.12,
-            opacity: 0.8 - Math.abs(x / rect.width) * 0.25,
-            duration: 0.6,
-            ease: "power2.out",
-            overwrite: "auto",
-          });
-        }
-      });
-
-      camContainer.addEventListener("mouseleave", () => {
-        gsap.to(camImg, {
-          rotateX: 0,
-          rotateY: 0,
-          x: 0,
-          y: 0,
-          duration: 1.2,
-          ease: "elastic.out(1, 0.4)",
-        });
-        if (camShadow) {
-          gsap.to(camShadow, {
-            x: 0,
-            scale: 1,
-            opacity: 1,
-            duration: 1.2,
-            ease: "elastic.out(1, 0.4)",
-          });
-        }
-      });
+    function nextHeroSlide() {
+      heroSlides[currentHeroSlide].classList.remove("active");
+      currentHeroSlide = (currentHeroSlide + 1) % heroSlides.length;
+      heroSlides[currentHeroSlide].classList.add("active");
     }
+
+    setInterval(nextHeroSlide, slideInterval);
   }
 
   // --- Animated Numbers Statistics ---

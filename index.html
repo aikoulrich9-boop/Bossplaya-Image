@@ -17,7 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
   
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1.1">
 </head>
 <body>
 
@@ -82,17 +82,21 @@
     <main>
       <!-- Hero Section -->
       <section id="hero" class="hero-section" aria-label="Introduction Cinématographique Bossplaya Image">
+        <!-- Background Carousel -->
+        <div class="hero-carousel" aria-hidden="true">
+          <div class="hero-slide active" style="background-image: url('assets/img/hero-1.png');"></div>
+          <div class="hero-slide" style="background-image: url('assets/img/hero-2.png');"></div>
+          <div class="hero-slide" style="background-image: url('assets/img/hero-3.png');"></div>
+          <div class="hero-slide" style="background-image: url('assets/img/hero-4.png');"></div>
+          <div class="hero-slide" style="background-image: url('assets/img/hero-5.png');"></div>
+          <div class="hero-slide" style="background-image: url('assets/img/hero-6.png');"></div>
+          <div class="hero-overlay"></div>
+        </div>
+
         <div class="hero-container">
           <!-- Huge Background Typography -->
           <div class="hero-bg-text-wrapper">
             <h1 class="hero-bg-title">BOSSPLAYA</h1>
-          </div>
-          
-          <!-- Floating Camera Showcase Container -->
-          <div class="hero-visual-wrapper" id="hero-cam-container">
-            <img src="assets/img/hero-camera.png" alt="Caméra Cinéma Professionnelle RED V-Raptor Flottante" class="hero-camera-img" id="hero-cam-img">
-            <div class="camera-shadow" id="hero-cam-shadow"></div>
-            <div class="camera-lens-glare"></div>
           </div>
           
           <!-- Hero Foreground Content -->
@@ -694,6 +698,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   
   <!-- Interactive Application Code -->
-  <script src="app.js"></script>
+  <script src="app.js?v=1.1"></script>
 </body>
 </html>
