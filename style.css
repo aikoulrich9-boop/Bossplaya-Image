@@ -837,49 +837,115 @@ p {
 /* --- Services Section --- */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 2.5rem;
 }
 
 .service-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-light);
-  padding: 4rem 3rem;
-  border-radius: 16px;
-  box-shadow: 0 10px 40px rgba(17, 17, 17, 0.01);
+  padding: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(17, 17, 17, 0.03);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
 }
 
 .service-card:hover {
   transform: translateY(-8px);
   border-color: var(--accent-gold);
-  box-shadow: 0 25px 50px rgba(201, 164, 106, 0.08);
+  box-shadow: 0 25px 50px rgba(201, 164, 106, 0.15);
 }
 
-.service-icon-wrapper {
+.service-img-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #0d0d0d;
+}
+
+.service-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.service-card:hover .service-img {
+  transform: scale(1.08);
+}
+
+.service-img-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.5) 100%);
+  pointer-events: none;
+}
+
+.service-icon-badge {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(17, 17, 17, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(201, 164, 106, 0.4);
   color: var(--accent-gold);
-  margin-bottom: 2rem;
-  display: inline-flex;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: var(--transition-fast);
+}
+
+.service-card:hover .service-icon-badge {
+  background: var(--accent-gold);
+  color: #111;
+  border-color: var(--accent-gold);
+  transform: scale(1.05);
 }
 
 .service-icon {
-  width: 42px;
-  height: 42px;
+  width: 22px;
+  height: 22px;
+}
+
+.service-card-body {
+  padding: 2.2rem 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
 
 .service-card-title {
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: 1.2rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.9rem;
   text-transform: uppercase;
   letter-spacing: -0.01em;
+  color: var(--text-primary);
+  transition: color var(--transition-fast);
+}
+
+.service-card:hover .service-card-title {
+  color: var(--accent-gold);
 }
 
 .service-card-desc {
   font-size: 0.95rem;
-  line-height: 1.6;
+  line-height: 1.65;
   color: var(--text-secondary);
 }
 
@@ -1911,3 +1977,15 @@ a.contact-value:hover {
   color: #111111 !important;
   border-color: #FAFAFA !important;
 }
+
+/* Custom Hero Description styling */
+.hero-desc {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.8) !important;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.6;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
