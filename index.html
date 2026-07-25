@@ -11,15 +11,16 @@
   <meta property="og:description" content="Excellence cinématographique et direction créative. Plus de 25 ans de campagnes de prestige, de publicités de luxe et d'événements d'envergure.">
   <meta property="og:type" content="website">
   
-  <!-- Google Fonts - Outfit for headlines, Inter for body -->
+  <!-- Google Fonts - Plus Jakarta Sans for cohesive luxury typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
   
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="style.css?v=1.2">
 </head>
 <body>
+
 
   <!-- Smooth Scrolling Container -->
   <div id="scroll-wrapper">
@@ -46,7 +47,8 @@
           <a href="#about" class="nav-link">À Propos</a>
           <a href="#services" class="nav-link">Services</a>
           <a href="#portfolio" class="nav-link">Portfolio</a>
-          <a href="#clients" class="nav-link">Clients</a>
+          <a href="#gallery" class="nav-link">Galerie</a>
+          <a href="#why-choose-us" class="nav-link">Pourquoi Nous</a>
           <a href="#contact" class="nav-link">Contact</a>
         </nav>
         
@@ -66,6 +68,9 @@
       </div>
     </header>
 
+    <!-- Mobile Drawer Overlay -->
+    <div class="mobile-drawer-overlay" id="mobile-drawer-overlay" aria-hidden="true"></div>
+
     <!-- Mobile Drawer Navigation -->
     <div class="mobile-menu" id="mobile-drawer" aria-hidden="true">
       <nav class="mobile-nav-links">
@@ -73,7 +78,8 @@
         <a href="#about" class="mobile-link">À Propos</a>
         <a href="#services" class="mobile-link">Services</a>
         <a href="#portfolio" class="mobile-link">Portfolio</a>
-        <a href="#clients" class="mobile-link">Clients</a>
+        <a href="#gallery" class="mobile-link">Galerie</a>
+        <a href="#why-choose-us" class="mobile-link">Pourquoi Nous</a>
         <a href="#contact" class="mobile-link">Contact</a>
         <a href="#contact" class="btn btn-primary btn-contact-cta mt-8 w-full justify-center">Discutons</a>
       </nav>
@@ -110,17 +116,20 @@
         <div class="hero-container">
           <!-- Huge Background Typography -->
           <div class="hero-bg-text-wrapper">
-            <h1 class="hero-bg-title">BOSSPLAYA</h1>
+            <div class="hero-bg-title" aria-hidden="true">BOSSPLAYA</div>
           </div>
           
           <!-- Hero Foreground Content -->
           <div class="hero-content">
-            <p class="hero-eyebrow">CREATING IMPACT SINCE 1998</p>
-            <h2 class="hero-subtitle">
-              BOSSPLAYA<br>
-              <span class="gold-gradient-text">IMAGE</span>
-            </h2>
-            <p class="hero-desc">Nous transformons les idées en expériences, les messages en émotions et les ambitions en résultats.</p>
+            <p class="hero-eyebrow">BOSSPLAYA IMAGE STUDIO</p>
+            <h1 class="hero-subtitle">
+              CREATING IMPACT<br>
+              <span class="gold-gradient-text">SINCE 1998</span>
+            </h1>
+            <p class="hero-desc">
+              Nous transformons les idées en expériences,<br>
+              les messages en émotions et les ambitions en résultats.
+            </p>
             
             <div class="hero-actions">
               <a href="#portfolio" class="btn btn-primary" id="hero-cta-work">Découvrir nos réalisations</a>
@@ -296,104 +305,112 @@
           <!-- Gallery Horizontal Track -->
           <div class="gallery-horizontal-track" id="gallery-track">
             <!-- Card 1: Corporate Productions -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="1" data-title="Film Corporate & Institutionnel" data-category="CORPORATE PRODUCTIONS" data-specs="RED V-Raptor 8K • Objectifs Cooke Anamorphic • DaVinci Resolve Studio" data-desc="Production haut de gamme retraçant la vision stratégique d'un leader industriel régional, tournée dans 4 pays d'Afrique de l'Ouest." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/service-video.png" alt="Film Institutionnel & Corporate" class="gallery-img">
+                <img src="assets/img/service-video.png" alt="Film Institutionnel & Corporate" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">CORPORATE PRODUCTIONS</span>
                     <h3 class="gallery-card-title">Film Corporate & Institutionnel</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
             </div>
             
             <!-- Card 2: Political Campaigns -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="2" data-title="Campagnes Politiques d'Envergure" data-category="POLITICAL CAMPAIGNS" data-specs="ARRI Alexa Mini LF • Éclairage Aputure Pro • Captation Directe Broadcast" data-desc="Conception et réalisation de la campagne audiovisuelle officielle avec diffusion télévisuelle nationale et stratégie d'influence sur les réseaux sociaux." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/gallery-political.png" alt="Campagnes Politiques d'Envergure" class="gallery-img">
+                <img src="assets/img/gallery-political.png" alt="Campagnes Politiques d'Envergure" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">POLITICAL CAMPAIGNS</span>
                     <h3 class="gallery-card-title">Campagnes Politiques d'Envergure</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
             </div>
             
             <!-- Card 3: Commercial Advertising -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="3" data-title="Publicités & Campagnes de Prestige" data-category="COMMERCIAL ADVERTISING" data-specs="Phantom Flex 4K • Studio 1000m² • Effets Visuels VFX & Color Grading" data-desc="Spot publicitaire télévisé pour une grande marque internationale de boissons, diffusé lors des événements sportifs majeurs." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/gallery-commercial.png" alt="Spots Publicitaires & Campagnes" class="gallery-img">
+                <img src="assets/img/gallery-commercial.png" alt="Spots Publicitaires & Campagnes" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">COMMERCIAL ADVERTISING</span>
                     <h3 class="gallery-card-title">Publicités & Campagnes de Prestige</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
             </div>
             
             <!-- Card 4: Music Videos -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="4" data-title="Clips Musicaux & Artistiques" data-category="MUSIC VIDEOS" data-specs="Sony FX6 & RED Komodo 6K • Drones FPV Racing • Direction Artistique Avancée" data-desc="Réalisation du clip vidéo officiel d'un artiste certifié platine, mêlant esthétique afro-futuriste et chorégraphie cinématographique." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/gallery-music.png" alt="Clips Vidéos & Production Artistique" class="gallery-img">
+                <img src="assets/img/gallery-music.png" alt="Clips Vidéos & Production Artistique" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">MUSIC VIDEOS</span>
                     <h3 class="gallery-card-title">Clips Musicaux & Artistiques</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Card 5: Live Events -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="5" data-title="Captations Live & Grands Concerts" data-category="LIVE EVENTS" data-specs="Regie Multi-Caméras 12 Canaux • Son Binaural Dolby • Transmission Satellite HD" data-desc="Captation en direct d'un festival majeur de 50 000 spectateurs avec diffusion en direct sur les chaînes nationales et internationales." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/service-music.png" alt="Captations Live & Concerts" class="gallery-img">
+                <img src="assets/img/service-music.png" alt="Captations Live & Concerts" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">LIVE EVENTS</span>
                     <h3 class="gallery-card-title">Captations Live & Grands Concerts</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Card 6: Brand Films -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="6" data-title="Films de Marque & Brand Content" data-category="BRAND FILMS" data-specs="RED Monstro 8K VV • Optiques Leica Summilux • Direction d'Acteurs Internationale" data-desc="Série documentaire de marque mettant en lumière l'artisanat et le prestige de la haute joaillerie et du luxe." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/service-branding.png" alt="Films de Marque & Brand Content" class="gallery-img">
+                <img src="assets/img/service-branding.png" alt="Films de Marque & Brand Content" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">BRAND FILMS</span>
                     <h3 class="gallery-card-title">Films de Marque & Brand Content</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Card 7: Drone Productions -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="7" data-title="Cinéma Aérien & Prises de Vues Drone" data-category="DRONE PRODUCTIONS" data-specs="DJI Inspire 3 8K CinemaDNG • Pilote Certifié DGAC • Vol de Nuit" data-desc="Prises de vues aériennes à couper le souffle pour des projets de défense, d'infrastructures et de documentaires géographiques." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/gallery-drone.png" alt="Drone Productions" class="gallery-img">
+                <img src="assets/img/gallery-drone.png" alt="Drone Productions" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">DRONE PRODUCTIONS</span>
                     <h3 class="gallery-card-title">Cinéma Aérien & Prises de Vues Drone</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
             </div>
 
             <!-- Card 8: Behind The Scenes -->
-            <div class="gallery-card">
+            <div class="gallery-card" data-project-id="8" data-title="Coulisses, Édition & Post-Production" data-category="BEHIND THE SCENES" data-specs="Station d'Édition Apple Silicon M3 Max • Color Grading HDR10 • Sound Design Pro Tools" data-desc="Découverte des coulisses de fabrication et du processus créatif de notre studio de post-production haut de gamme." data-video="https://player.vimeo.com/video/1010373809?autoplay=1">
               <div class="gallery-img-wrapper">
-                <img src="assets/img/service-postprod.png" alt="Coulisses & Post-Production" class="gallery-img">
+                <img src="assets/img/service-postprod.png" alt="Coulisses & Post-Production" class="gallery-img" loading="lazy" decoding="async">
                 <div class="gallery-card-overlay">
                   <div class="gallery-card-meta">
                     <span class="gallery-category">BEHIND THE SCENES</span>
                     <h3 class="gallery-card-title">Coulisses, Édition & Post-Production</h3>
+                    <span class="view-project-btn">EXPAND CASE STUDY &rarr;</span>
                   </div>
                 </div>
               </div>
@@ -432,6 +449,157 @@
         <div class="lightbox-content">
           <!-- Premium fallback video loop or standard embedding -->
           <iframe id="lightbox-iframe" src="" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <!-- Photo Gallery Section (Bento Grid in Reference Style) -->
+      <section id="gallery" class="photo-gallery-section scroll-section">
+        <div class="section-container">
+          <!-- Gallery Top Header matching the reference photo -->
+          <div class="gallery-ref-header">
+            <div class="gallery-header-left">
+              <span class="gallery-pill-badge">Galerie Photo</span>
+              <h2 class="gallery-ref-title">Moments de Tournage</h2>
+            </div>
+            <div class="gallery-header-right">
+              <p class="gallery-ref-desc">Prises de vues inédites, coulisses de production cinématographique et instants de création capturés sur nos plateaux à travers le continent.</p>
+            </div>
+          </div>
+
+          <!-- Interactive Category Filter Bar -->
+          <div class="gallery-filter-bar">
+            <button class="gallery-filter-btn active" data-filter="all">Toutes les photos</button>
+            <button class="gallery-filter-btn" data-filter="cinema">Tournages Cinéma 8K</button>
+            <button class="gallery-filter-btn" data-filter="drone">Drones & Aérien</button>
+            <button class="gallery-filter-btn" data-filter="music">Clips & Musique</button>
+            <button class="gallery-filter-btn" data-filter="postprod">Post-Production</button>
+          </div>
+          
+          <!-- Bento Grid Matching the exact layout with ZERO gaps (12 cards) -->
+          <div class="gallery-bento-grid">
+            <!-- Card 1: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
+              <img src="assets/img/bento-1.png" alt="Tournage Cinématographique RED 8K" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Production RED V-Raptor 8K</span>
+                <h3 class="caption-title">Plateau de Tournage Dakar</h3>
+              </div>
+            </div>
+
+            <!-- Card 2: Tall (1 col x 2 rows) -->
+            <div class="gallery-bento-card card-tall reveal-item" data-category="drone">
+              <img src="assets/img/bento-2.png" alt="Captation Aérienne Drone Studio" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Prises de Vues Aériennes</span>
+                <h3 class="caption-title">Perspectives Drone FPV</h3>
+              </div>
+            </div>
+
+            <!-- Card 3: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
+              <img src="assets/img/bento-3.png" alt="Sommet & Discours Institutionnel" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Couverture Événementielle</span>
+                <h3 class="caption-title">Discours Presidential Summit</h3>
+              </div>
+            </div>
+
+            <!-- Card 4: Tall (1 col x 2 rows) -->
+            <div class="gallery-bento-card card-tall reveal-item" data-category="music">
+              <img src="assets/img/bento-4.png" alt="Clip Musical Artiste" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Clip Vidéo & Musique</span>
+                <h3 class="caption-title">Direction Artistique</h3>
+              </div>
+            </div>
+
+            <!-- Card 5: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
+              <img src="assets/img/bento-5.png" alt="Publicité Marque Luxe" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Campagne Marque</span>
+                <h3 class="caption-title">Spot Luxe Abidjan</h3>
+              </div>
+            </div>
+
+            <!-- Card 6: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="postprod">
+              <img src="assets/img/bento-6.png" alt="Suite de Post-Production & Étalonnage" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Post-Production</span>
+                <h3 class="caption-title">Étalonnage 4K HDR</h3>
+              </div>
+            </div>
+
+            <!-- Card 7: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="postprod">
+              <img src="assets/img/bento-7.png" alt="Équipement Cinéma & Optiques" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Optiques ARRI Master Prime</span>
+                <h3 class="caption-title">Matériel & Caméras Pro</h3>
+              </div>
+            </div>
+
+            <!-- Card 8: Tall (1 col x 2 rows) -->
+            <div class="gallery-bento-card card-tall reveal-item" data-category="cinema">
+              <img src="assets/img/bento-8.png" alt="Tournage Documentaire Savane" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Tournage Documentaire</span>
+                <h3 class="caption-title">Expédition Afrique</h3>
+              </div>
+            </div>
+
+            <!-- Card 9: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="drone">
+              <img src="assets/img/bento-9.png" alt="Regie Broadcast Satellite" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Diffusion Direct</span>
+                <h3 class="caption-title">Régie Mobile Satellite</h3>
+              </div>
+            </div>
+
+            <!-- Card 10: Tall (1 col x 2 rows) -->
+            <div class="gallery-bento-card card-tall reveal-item" data-category="music">
+              <img src="assets/img/bento-10.png" alt="Coulisses de Production Cinema" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Coulisses Plateau</span>
+                <h3 class="caption-title">Clap de Tournage</h3>
+              </div>
+            </div>
+
+            <!-- Card 11: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
+              <img src="assets/img/bento-11.png" alt="Publicité Automobile Nuit" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Prises de Vues Roulantes</span>
+                <h3 class="caption-title">Publicité Auto Nuit</h3>
+              </div>
+            </div>
+
+            <!-- Card 12: Wide (2 cols x 1 row) -->
+            <div class="gallery-bento-card card-wide reveal-item" data-category="postprod">
+              <img src="assets/img/bento-12.png" alt="Studio Audio Neumann" loading="lazy" decoding="async">
+              <div class="gallery-card-caption">
+                <span class="caption-tag">Sound Design & Mixage</span>
+                <h3 class="caption-title">Studio Enregistrement Pro</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fullscreen Photo HD Lightbox Modal -->
+      <div class="photo-lightbox-modal" id="photo-lightbox" aria-hidden="true" role="dialog" aria-label="Agrandissement Photo HD">
+        <button class="photo-lightbox-close" id="photo-lightbox-close" aria-label="Fermer la photo">&times;</button>
+        <button class="photo-lightbox-nav photo-lightbox-prev" id="photo-lightbox-prev" aria-label="Photo précédente">&#10094;</button>
+        <button class="photo-lightbox-nav photo-lightbox-next" id="photo-lightbox-next" aria-label="Photo suivante">&#10095;</button>
+        
+        <div class="photo-lightbox-container">
+          <img id="photo-lightbox-img" src="" alt="Agrandissement Photo HD">
+          <div class="photo-lightbox-caption">
+            <span class="photo-lightbox-tag" id="photo-lightbox-tag">RED V-RAPTOR 8K</span>
+            <h3 class="photo-lightbox-title" id="photo-lightbox-title">Plateau de Tournage Dakar</h3>
+          </div>
         </div>
       </div>
 
@@ -532,198 +700,6 @@
         </div>
       </section>
 
-      <!-- Client Logos Scrolling Marquee -->
-      <section id="clients" class="marquee-section">
-        <div class="marquee-intro">
-          <p class="marquee-subtitle">LA CONFIANCE DES MARQUES DE CLASSE MONDIALE</p>
-        </div>
-        
-        <div class="marquee-wrapper">
-          <div class="marquee-track">
-            <!-- Brand 1: Orange -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 700; text-transform: lowercase; letter-spacing: -0.02em;">orange</span>
-            </div>
-            <!-- Brand 2: MTN -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase;">MTN</span>
-            </div>
-            <!-- Brand 3: Moov -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: -0.05em; text-transform: lowercase;">moov</span>
-            </div>
-            <!-- Brand 4: Coca-Cola -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text font-serif italic" style="font-family: Georgia, serif; font-weight: bold; letter-spacing: -0.02em;">Coca-Cola</span>
-            </div>
-            <!-- Brand 5: Guinness -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text font-serif" style="font-family: Garamond, serif; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600;">Guinness</span>
-            </div>
-            <!-- Brand 6: Universal Music -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; font-size: 0.95rem;">Universal Music</span>
-            </div>
-            <!-- Brand 7: Port Autonome d'Abidjan -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; font-size: 0.85rem;">Port Abidjan</span>
-            </div>
-            <!-- Brand 8: Côte d'Ivoire Télécom -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase; font-size: 0.85rem;">CI Télécom</span>
-            </div>
-            <!-- Brand 9: Les Brasseries du Cameroun -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text font-serif" style="font-family: Garamond, serif; font-style: italic; font-size: 0.9rem;">SABC</span>
-            </div>
-            
-            <!-- Duplicates for Infinite Loop -->
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 700; text-transform: lowercase; letter-spacing: -0.02em;">orange</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase;">MTN</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: -0.05em; text-transform: lowercase;">moov</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text font-serif italic" style="font-family: Georgia, serif; font-weight: bold; letter-spacing: -0.02em;">Coca-Cola</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text font-serif" style="font-family: Garamond, serif; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600;">Guinness</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; font-size: 0.95rem;">Universal Music</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; font-size: 0.85rem;">Port Abidjan</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text" style="font-family: var(--font-display); font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase; font-size: 0.85rem;">CI Télécom</span>
-            </div>
-            <div class="brand-logo-card">
-              <span class="brand-logo-text font-serif" style="font-family: Garamond, serif; font-style: italic; font-size: 0.9rem;">SABC</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Testimonials Section -->
-      <section id="testimonials" class="testimonials-section scroll-section">
-        <div class="section-container">
-          <header class="section-header text-center">
-            <p class="section-eyebrow">RÉPUTATION</p>
-            <h2 class="section-title">CE QUE DISENT NOS COLLABORATEURS</h2>
-            <p class="section-subtitle">Lisez les témoignages de campagnes politiques, de marques mondiales et de réalisateurs.</p>
-          </header>
-          
-          <div class="testimonial-slider-container">
-            <div class="testimonial-track" id="testimonial-track">
-              <!-- Testimonial 1 -->
-              <div class="testimonial-slide active">
-                <div class="testimonial-glass-card">
-                  <span class="quote-mark">“</span>
-                  <p class="testimonial-quote">
-                    Bossplaya Image a transformé le récit de notre campagne. Leur capacité à livrer un prestige visuel cinématographique sous une immense pression de temps a été un atout critique.
-                  </p>
-                  <div class="testimonial-author">
-                    <h4 class="author-name">Jean-Baptiste Durand</h4>
-                    <p class="author-role">Directeur des Médias, Campagne Présidentielle</p>
-                  </div>
-                </div>
-              </div>
-              
-              <!-- Testimonial 2 -->
-              <div class="testimonial-slide">
-                <div class="testimonial-glass-card">
-                  <span class="quote-mark">“</span>
-                  <p class="testimonial-quote">
-                    L'infrastructure de leur équipement est de classe mondiale, mais c'est leur œil stratégique et leur direction créative qui les distinguent vraiment. Un véritable chef-d'œuvre de publicité.
-                  </p>
-                  <div class="testimonial-author">
-                    <h4 class="author-name">Clara Mendonça</h4>
-                    <p class="author-role">VP du Marketing, Aurum Luxury Goods</p>
-                  </div>
-                </div>
-              </div>
-              
-              <!-- Testimonial 3 -->
-              <div class="testimonial-slide">
-                <div class="testimonial-glass-card">
-                  <span class="quote-mark">“</span>
-                  <p class="testimonial-quote">
-                    Les séquences de drones et les effets visuels qu'ils ont rendus pour notre clip musical ont élevé la production aux standards du cinéma. Bossplaya est le standard premium.
-                  </p>
-                  <div class="testimonial-author">
-                    <h4 class="author-name">Marcus Sterling</h4>
-                    <p class="author-role">Producteur Exécutif, Zenith Records</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <!-- Controls -->
-            <div class="slider-controls" aria-label="Contrôles du Slider">
-              <button class="slider-btn prev-btn" id="slider-prev-btn" aria-label="Témoignage Précédent">
-                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M15 18l-6-6 6-6"/></svg>
-              </button>
-              <div class="slider-dots" id="slider-indicator-dots">
-                <span class="dot active"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-              </div>
-              <button class="slider-btn next-btn" id="slider-next-btn" aria-label="Témoignage Suivant">
-                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M9 18l6-6-6-6"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Process Section -->
-      <section id="process" class="process-section scroll-section">
-        <div class="section-container">
-          <header class="section-header text-center">
-            <p class="section-eyebrow">PROCESSUS</p>
-            <h2 class="section-title">LE CHEMIN VERS LE PRESTIGE</h2>
-            <p class="section-subtitle">Comment nous orchestrons les productions, du brief conceptuel à la livraison cinématographique finale.</p>
-          </header>
-          
-          <div class="process-grid">
-            <!-- Card 1 -->
-            <div class="process-card reveal-item">
-              <div class="process-step">01</div>
-              <h3 class="process-card-title">Découverte</h3>
-              <p class="process-card-desc">Immersion dans vos objectifs, définition du concept, analyse du public cible et de vos enjeux stratégiques.</p>
-            </div>
-            <!-- Card 2 -->
-            <div class="process-card reveal-item">
-              <div class="process-step">02</div>
-              <h3 class="process-card-title">Stratégie</h3>
-              <p class="process-card-desc">Ciblage précis, positionnement éditorial et conception du message clé pour maximiser l'impact.</p>
-            </div>
-            <!-- Card 3 -->
-            <div class="process-card reveal-item">
-              <div class="process-step">03</div>
-              <h3 class="process-card-title">Pré-production</h3>
-              <p class="process-card-desc">Scénarisation, storyboarding, repérages, casting, planification logistique et direction artistique.</p>
-            </div>
-            <!-- Card 4 -->
-            <div class="process-card reveal-item">
-              <div class="process-step">04</div>
-              <h3 class="process-card-title">Production</h3>
-              <p class="process-card-desc">Tournage cinématographique, prises de vues aériennes, captation sonore et direction d'acteurs.</p>
-            </div>
-            <!-- Card 5 -->
-            <div class="process-card reveal-item">
-              <div class="process-step">05</div>
-              <h3 class="process-card-title">Post-production & Diffusion</h3>
-              <p class="process-card-desc">Montage, étalonnage de prestige, design sonore, mixage, et accompagnement à la diffusion multicanal.</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <!-- Final CTA Section -->
       <section id="contact" class="cta-section">
@@ -736,8 +712,12 @@
             </h2>
             <p class="cta-subtitle">Qu'il s'agisse d'une campagne nationale, d'un film institutionnel, d'un spot publicitaire ou d'un projet artistique, notre équipe vous accompagne de l'idée jusqu'à la diffusion.</p>
             
-            <div class="cta-action-wrapper">
-              <a href="mailto:contact@bossplaya.com" class="btn btn-primary btn-lg" id="final-cta-talk">Démarrer un projet</a>
+            <!-- Discutons Main Action Button -->
+            <div class="cta-action-wrapper mt-8 text-center">
+              <a href="mailto:contact@bossplaya.com" class="btn btn-primary btn-lg btn-discutons-main" id="btn-discutons-main">
+                <span>Discutons</span>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 0.5rem;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
             </div>
           </div>
           
@@ -780,7 +760,9 @@
               <li><a href="#about">À Propos</a></li>
               <li><a href="#services">Services</a></li>
               <li><a href="#portfolio">Portfolio</a></li>
-              <li><a href="#clients">Clients</a></li>
+              <li><a href="#gallery">Galerie</a></li>
+              <li><a href="#why-choose-us">Pourquoi Nous</a></li>
+              <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
           
@@ -807,12 +789,35 @@
   </div>
 
   <!-- CDN Script Dependencies -->
-  <!-- Lenis for Smooth Scroll -->
-  <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
   <!-- GSAP and ScrollTrigger -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   
+  <!-- Case Study Project Lightbox Modal -->
+  <div class="lightbox-modal case-study-modal" id="project-case-modal" aria-hidden="true" role="dialog" aria-label="Fiche Projet Cinématographique">
+    <button class="lightbox-close" id="modal-project-close">&times;</button>
+    <div class="case-study-container">
+      <div class="case-study-header">
+        <span class="case-study-category" id="modal-project-category">CORPORATE PRODUCTIONS</span>
+        <h2 class="case-study-title" id="modal-project-title">Titre du Projet</h2>
+      </div>
+      <div class="case-study-media-wrapper">
+        <iframe id="modal-project-iframe" src="" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="case-study-details-grid">
+        <div class="case-study-desc-col">
+          <h4 class="case-study-label">PRÉSENTATION DU PROJET</h4>
+          <p class="case-study-text" id="modal-project-desc">Description du projet...</p>
+        </div>
+        <div class="case-study-specs-col">
+          <h4 class="case-study-label">SPÉCIFICATIONS TECHNIQUES</h4>
+          <p class="case-study-specs" id="modal-project-specs">Matériel & Équipements...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
   <!-- Interactive Application Code -->
   <script src="app.js?v=1.2"></script>
 </body>
