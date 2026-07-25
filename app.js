@@ -468,100 +468,168 @@ document.addEventListener("DOMContentLoaded", () => {
       }, 1200);
     });
   }
-  // --- 4. Bento Photo Gallery Category Filtering & HD Lightbox Engine ---
-  const filterBtns = document.querySelectorAll(".gallery-filter-btn");
-  const bentoCards = document.querySelectorAll(".gallery-bento-card");
-  const photoLightbox = document.getElementById("photo-lightbox");
-  const photoLightboxImg = document.getElementById("photo-lightbox-img");
-  const photoLightboxTitle = document.getElementById("photo-lightbox-title");
-  const photoLightboxTag = document.getElementById("photo-lightbox-tag");
-  const photoLightboxClose = document.getElementById("photo-lightbox-close");
-  const photoLightboxPrev = document.getElementById("photo-lightbox-prev");
-  const photoLightboxNext = document.getElementById("photo-lightbox-next");
+  // --- 4. 3D Coverflow Visual Diary Engine ---
+  const diaryStage = document.getElementById("diary-3d-stage");
+  const diaryCards = Array.from(document.querySelectorAll(".diary-card"));
+  const diaryPills = document.querySelectorAll(".diary-pill");
+  const diaryPrevBtn = document.getElementById("diary-prev-btn");
+  const diaryNextBtn = document.getElementById("diary-next-btn");
 
-  let currentPhotoIndex = 0;
-  let activeCardsList = Array.from(bentoCards);
+  if (diaryStage && diaryCards.length > 0) {
+    let activeIndex = Math.floor(diaryCards.length / 2);
+    let filteredCards = [...diaryCards];
 
-  // Category Filtering
-  if (filterBtns.length > 0 && bentoCards.length > 0) {
-    filterBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const filter = btn.getAttribute("data-filter");
+    function updateCoverFlow() {
+      const isMobile = window.innerWidth < 768;
+      const spacing = isMobile ? 130 : 200;
 
-        filterBtns.forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
+      diaryCards.forEach((card) => {
+        const cardIndex = filteredCards.indexOf(card);
+        
+        if (cardIndex === -1) {
+          card.style.opacity = "0";
+          card.style.pointerEvents = "none";
+          card.style.transform = "scale(0.4) translateZ(-500px)";
+          card.classList.remove("active-center");
+          return;
+        }
 
-        bentoCards.forEach((card) => {
-          const category = card.getAttribute("data-category");
-          if (filter === "all" || category === filter) {
-            card.classList.remove("is-hidden");
-          } else {
-            card.classList.add("is-hidden");
-          }
-        });
+        const offset = cardIndex - activeIndex;
+        const absOffset = Math.abs(offset);
 
-        activeCardsList = Array.from(bentoCards).filter((c) => !c.classList.contains("is-hidden"));
+        if (absOffset === 0) {
+          card.style.transform = `translateX(0px) translateZ(120px) scale(1.1)`;
+          card.style.zIndex = "20";
+          card.style.opacity = "1";
+          card.style.filter = "none";
+          card.classList.add("active-center");
+          card.style.pointerEvents = "auto";
+        } else if (absOffset === 1) {
+          const sign = Math.sign(offset);
+          const translateX = sign * spacing;
+          const rotateY = -sign * 18;
+          card.style.transform = `translateX(${translateX}px) translateZ(0px) rotateY(${rotateY}deg) scale(0.88)`;
+          card.style.zIndex = "10";
+          card.style.opacity = "0.85";
+          card.style.filter = "brightness(0.88)";
+          card.classList.remove("active-center");
+          card.style.pointerEvents = "auto";
+        } else if (absOffset === 2) {
+          const sign = Math.sign(offset);
+          const translateX = sign * (spacing * 1.75);
+          const rotateY = -sign * 28;
+          card.style.transform = `translateX(${translateX}px) translateZ(-120px) rotateY(${rotateY}deg) scale(0.72)`;
+          card.style.zIndex = "5";
+          card.style.opacity = "0.55";
+          card.style.filter = "brightness(0.75)";
+          card.classList.remove("active-center");
+          card.style.pointerEvents = "auto";
+        } else if (absOffset === 3) {
+          const sign = Math.sign(offset);
+          const translateX = sign * (spacing * 2.3);
+          const rotateY = -sign * 35;
+          card.style.transform = `translateX(${translateX}px) translateZ(-250px) rotateY(${rotateY}deg) scale(0.58)`;
+          card.style.zIndex = "2";
+          card.style.opacity = "0.25";
+          card.style.filter = "brightness(0.5)";
+          card.classList.remove("active-center");
+          card.style.pointerEvents = "auto";
+        } else {
+          card.style.opacity = "0";
+          card.style.pointerEvents = "none";
+          card.style.transform = `translateX(${Math.sign(offset) * 700}px) translateZ(-400px) scale(0.4)`;
+          card.classList.remove("active-center");
+        }
       });
-    });
-  }
+    }
 
-  // Fullscreen Photo Lightbox
-  if (bentoCards.length > 0 && photoLightbox) {
-    const updatePhotoLightbox = (index) => {
-      if (activeCardsList.length === 0) return;
-      currentPhotoIndex = (index + activeCardsList.length) % activeCardsList.length;
-      const targetCard = activeCardsList[currentPhotoIndex];
-      const img = targetCard.querySelector("img");
-      const tag = targetCard.querySelector(".caption-tag");
-      const title = targetCard.querySelector(".caption-title");
-
-      if (img && photoLightboxImg) photoLightboxImg.src = img.src;
-      if (tag && photoLightboxTag) photoLightboxTag.textContent = tag.textContent;
-      if (title && photoLightboxTitle) photoLightboxTitle.textContent = title.textContent;
-    };
-
-    bentoCards.forEach((card) => {
+    // Card Click Action
+    diaryCards.forEach((card) => {
       card.addEventListener("click", () => {
-        activeCardsList = Array.from(bentoCards).filter((c) => !c.classList.contains("is-hidden"));
-        const cardIndex = activeCardsList.indexOf(card);
-        updatePhotoLightbox(cardIndex >= 0 ? cardIndex : 0);
-        photoLightbox.classList.add("active");
-        photoLightbox.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden";
+        const cardIndex = filteredCards.indexOf(card);
+        if (cardIndex !== -1) {
+          if (cardIndex === activeIndex) {
+            const videoLightbox = document.getElementById("video-lightbox");
+            const iframe = document.getElementById("lightbox-iframe");
+            if (videoLightbox && iframe) {
+              const videoUrl = "https://player.vimeo.com/video/1010373809?autoplay=1&title=0&byline=0&portrait=0";
+              iframe.setAttribute("src", videoUrl);
+              videoLightbox.classList.add("open");
+              videoLightbox.setAttribute("aria-hidden", "false");
+              if (typeof lenis !== "undefined" && lenis) lenis.stop();
+            }
+          } else {
+            activeIndex = cardIndex;
+            updateCoverFlow();
+          }
+        }
       });
     });
 
-    const closePhotoLightbox = () => {
-      photoLightbox.classList.remove("active");
-      photoLightbox.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-    };
-
-    if (photoLightboxClose) photoLightboxClose.addEventListener("click", closePhotoLightbox);
-
-    if (photoLightboxPrev) {
-      photoLightboxPrev.addEventListener("click", (e) => {
-        e.stopPropagation();
-        updatePhotoLightbox(currentPhotoIndex - 1);
-      });
-    }
-
-    if (photoLightboxNext) {
-      photoLightboxNext.addEventListener("click", (e) => {
-        e.stopPropagation();
-        updatePhotoLightbox(currentPhotoIndex + 1);
+    // Arrow controls
+    if (diaryPrevBtn) {
+      diaryPrevBtn.addEventListener("click", () => {
+        if (filteredCards.length === 0) return;
+        activeIndex = (activeIndex - 1 + filteredCards.length) % filteredCards.length;
+        updateCoverFlow();
       });
     }
 
-    photoLightbox.addEventListener("click", (e) => {
-      if (e.target === photoLightbox) closePhotoLightbox();
+    if (diaryNextBtn) {
+      diaryNextBtn.addEventListener("click", () => {
+        if (filteredCards.length === 0) return;
+        activeIndex = (activeIndex + 1) % filteredCards.length;
+        updateCoverFlow();
+      });
+    }
+
+    // Category Pill Filter
+    diaryPills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        const category = pill.getAttribute("data-category");
+        if (!category) return;
+
+        diaryPills.forEach((p) => p.classList.remove("active"));
+        pill.classList.add("active");
+
+        if (category === "all") {
+          filteredCards = [...diaryCards];
+        } else {
+          filteredCards = diaryCards.filter((card) => {
+            const cardCat = card.getAttribute("data-category");
+            return cardCat === category;
+          });
+          if (filteredCards.length === 0) {
+            filteredCards = [...diaryCards];
+          }
+        }
+
+        activeIndex = Math.floor(filteredCards.length / 2);
+        updateCoverFlow();
+      });
     });
 
-    document.addEventListener("keydown", (e) => {
-      if (!photoLightbox.classList.contains("active")) return;
-      if (e.key === "Escape") closePhotoLightbox();
-      if (e.key === "ArrowLeft") updatePhotoLightbox(currentPhotoIndex - 1);
-      if (e.key === "ArrowRight") updatePhotoLightbox(currentPhotoIndex + 1);
-    });
+    // Touch & Swipe Support
+    let touchStartX = 0;
+    diaryStage.addEventListener("touchstart", (e) => {
+      touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+
+    diaryStage.addEventListener("touchend", (e) => {
+      const touchEndX = e.changedTouches[0].clientX;
+      const diff = touchStartX - touchEndX;
+      if (Math.abs(diff) > 40) {
+        if (diff > 0) {
+          activeIndex = (activeIndex + 1) % filteredCards.length;
+        } else {
+          activeIndex = (activeIndex - 1 + filteredCards.length) % filteredCards.length;
+        }
+        updateCoverFlow();
+      }
+    }, { passive: true });
+
+    // Initialize
+    updateCoverFlow();
+    window.addEventListener("resize", updateCoverFlow);
   }
 });

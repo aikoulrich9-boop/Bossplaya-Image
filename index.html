@@ -169,15 +169,15 @@
                 Nous réunissons stratégie, créativité et excellence technique pour produire des contenus qui dépassent les attentes.
               </p>
               
-              <!-- Tag Pill List -->
-              <div class="about-tags" aria-label="Nos Spécialités">
+              <!-- Tag Pill List (Organized Grid, No Outer Box) -->
+              <div class="about-tags-grid" aria-label="Nos Spécialités">
                 <span class="tag-pill">Corporate & Institutionnel</span>
                 <span class="tag-pill">Politique & Campagnes</span>
                 <span class="tag-pill">Culture & Divertissement</span>
                 <span class="tag-pill">Marques & Publicité</span>
                 <span class="tag-pill">Production Cinématographique</span>
                 <span class="tag-pill">Stratégie de Communication</span>
-                <span class="tag-pill">Storytelling Visuel</span>
+                <span class="tag-pill full-span">Storytelling Visuel & Post-Production</span>
               </div>
             </div>
             
@@ -452,156 +452,142 @@
         </div>
       </div>
 
-      <!-- Photo Gallery Section (Bento Grid in Reference Style) -->
+      <!-- Photo Gallery Section (3D Coverflow Visual Diary Style) -->
       <section id="gallery" class="photo-gallery-section scroll-section">
         <div class="section-container">
-          <!-- Gallery Top Header matching the reference photo -->
-          <div class="gallery-ref-header">
-            <div class="gallery-header-left">
-              <span class="gallery-pill-badge">Galerie Photo</span>
-              <h2 class="gallery-ref-title">Moments de Tournage</h2>
-            </div>
-            <div class="gallery-header-right">
-              <p class="gallery-ref-desc">Prises de vues inédites, coulisses de production cinématographique et instants de création capturés sur nos plateaux à travers le continent.</p>
-            </div>
-          </div>
-
-          <!-- Interactive Category Filter Bar -->
-          <div class="gallery-filter-bar">
-            <button class="gallery-filter-btn active" data-filter="all">Toutes les photos</button>
-            <button class="gallery-filter-btn" data-filter="cinema">Tournages Cinéma 8K</button>
-            <button class="gallery-filter-btn" data-filter="drone">Drones & Aérien</button>
-            <button class="gallery-filter-btn" data-filter="music">Clips & Musique</button>
-            <button class="gallery-filter-btn" data-filter="postprod">Post-Production</button>
-          </div>
           
-          <!-- Bento Grid Matching the exact layout with ZERO gaps (12 cards) -->
-          <div class="gallery-bento-grid">
-            <!-- Card 1: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
-              <img src="assets/img/bento-1.png" alt="Tournage Cinématographique RED 8K" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Production RED V-Raptor 8K</span>
-                <h3 class="caption-title">Plateau de Tournage Dakar</h3>
-              </div>
-            </div>
+          <!-- Top Header Matching Reference -->
+          <div class="diary-header text-center">
+            <span class="diary-eyebrow">GALLERY</span>
+            <h2 class="diary-title">Bossplaya Visual Diary</h2>
+            <p class="diary-subtitle">Découvrez le monde à travers nos objectifs : aventures, tournages et réalisations visuelles.</p>
+          </div>
 
-            <!-- Card 2: Tall (1 col x 2 rows) -->
-            <div class="gallery-bento-card card-tall reveal-item" data-category="drone">
-              <img src="assets/img/bento-2.png" alt="Captation Aérienne Drone Studio" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Prises de Vues Aériennes</span>
-                <h3 class="caption-title">Perspectives Drone FPV</h3>
-              </div>
-            </div>
-
-            <!-- Card 3: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
-              <img src="assets/img/bento-3.png" alt="Sommet & Discours Institutionnel" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Couverture Événementielle</span>
-                <h3 class="caption-title">Discours Presidential Summit</h3>
-              </div>
-            </div>
-
-            <!-- Card 4: Tall (1 col x 2 rows) -->
-            <div class="gallery-bento-card card-tall reveal-item" data-category="music">
-              <img src="assets/img/bento-4.png" alt="Clip Musical Artiste" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Clip Vidéo & Musique</span>
-                <h3 class="caption-title">Direction Artistique</h3>
-              </div>
-            </div>
-
-            <!-- Card 5: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
-              <img src="assets/img/bento-5.png" alt="Publicité Marque Luxe" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Campagne Marque</span>
-                <h3 class="caption-title">Spot Luxe Abidjan</h3>
-              </div>
-            </div>
-
-            <!-- Card 6: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="postprod">
-              <img src="assets/img/bento-6.png" alt="Suite de Post-Production & Étalonnage" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Post-Production</span>
-                <h3 class="caption-title">Étalonnage 4K HDR</h3>
-              </div>
-            </div>
-
-            <!-- Card 7: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="postprod">
-              <img src="assets/img/bento-7.png" alt="Équipement Cinéma & Optiques" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Optiques ARRI Master Prime</span>
-                <h3 class="caption-title">Matériel & Caméras Pro</h3>
-              </div>
-            </div>
-
-            <!-- Card 8: Tall (1 col x 2 rows) -->
-            <div class="gallery-bento-card card-tall reveal-item" data-category="cinema">
-              <img src="assets/img/bento-8.png" alt="Tournage Documentaire Savane" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Tournage Documentaire</span>
-                <h3 class="caption-title">Expédition Afrique</h3>
-              </div>
-            </div>
-
-            <!-- Card 9: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="drone">
-              <img src="assets/img/bento-9.png" alt="Regie Broadcast Satellite" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Diffusion Direct</span>
-                <h3 class="caption-title">Régie Mobile Satellite</h3>
-              </div>
-            </div>
-
-            <!-- Card 10: Tall (1 col x 2 rows) -->
-            <div class="gallery-bento-card card-tall reveal-item" data-category="music">
-              <img src="assets/img/bento-10.png" alt="Coulisses de Production Cinema" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Coulisses Plateau</span>
-                <h3 class="caption-title">Clap de Tournage</h3>
-              </div>
-            </div>
-
-            <!-- Card 11: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="cinema">
-              <img src="assets/img/bento-11.png" alt="Publicité Automobile Nuit" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Prises de Vues Roulantes</span>
-                <h3 class="caption-title">Publicité Auto Nuit</h3>
-              </div>
-            </div>
-
-            <!-- Card 12: Wide (2 cols x 1 row) -->
-            <div class="gallery-bento-card card-wide reveal-item" data-category="postprod">
-              <img src="assets/img/bento-12.png" alt="Studio Audio Neumann" loading="lazy" decoding="async">
-              <div class="gallery-card-caption">
-                <span class="caption-tag">Sound Design & Mixage</span>
-                <h3 class="caption-title">Studio Enregistrement Pro</h3>
-              </div>
+          <!-- Category Filter Pills Bar (Single-Word Concise Sectors) -->
+          <div class="diary-filter-container">
+            <div class="diary-filter-bar">
+              <button class="diary-pill active" data-category="all">Tous</button>
+              <button class="diary-pill" data-category="corporate">Corporate</button>
+              <button class="diary-pill" data-category="politique">Politique</button>
+              <button class="diary-pill" data-category="publicite">Publicité</button>
+              <button class="diary-pill" data-category="clips">Clips</button>
+              <button class="diary-pill" data-category="cinema">Cinéma</button>
+              <button class="diary-pill" data-category="drone">Drone</button>
+              <button class="diary-pill" data-category="postprod">Post-Prod</button>
             </div>
           </div>
+
+          <!-- 3D Cover Flow Stage -->
+          <div class="diary-3d-wrapper">
+            <div class="diary-3d-stage" id="diary-3d-stage">
+
+              <!-- Card 1: Cinema RED 8K -->
+              <div class="diary-card" data-index="0" data-category="cinema" data-type="image">
+                <img src="assets/img/hero-camera.png" alt="Tournage RED 8K" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Cinéma & Documentaires</span>
+                  <h3 class="diary-card-heading">RED V-Raptor 8K Production</h3>
+                </div>
+              </div>
+
+              <!-- Card 2: Drone Aérien -->
+              <div class="diary-card" data-index="1" data-category="drone" data-type="video">
+                <img src="assets/img/bento-1.png" alt="Captation Aérienne Drone" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Drones & Prises Aériennes</span>
+                  <h3 class="diary-card-heading">Vol FPV au Coucher du Soleil</h3>
+                </div>
+                <div class="diary-play-icon" aria-label="Vidéo">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+              </div>
+
+              <!-- Card 3: Corporate & Institutionnel -->
+              <div class="diary-card active-center" data-index="2" data-category="corporate" data-type="image">
+                <img src="assets/img/bento-2.png" alt="Film Corporate & Institutionnel" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Corporate & Institutionnel</span>
+                  <h3 class="diary-card-heading">Film Stratégique d'Entreprise</h3>
+                </div>
+              </div>
+
+              <!-- Card 4: Politique & Campagnes -->
+              <div class="diary-card" data-index="3" data-category="politique" data-type="video">
+                <img src="assets/img/bento-3.png" alt="Campagne Politique & Influence" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Politique & Campagnes</span>
+                  <h3 class="diary-card-heading">Communication Présidentielle</h3>
+                </div>
+                <div class="diary-play-icon" aria-label="Vidéo">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+              </div>
+
+              <!-- Card 5: Marques & Publicité -->
+              <div class="diary-card" data-index="4" data-category="publicite" data-type="image">
+                <img src="assets/img/bento-4.png" alt="Spot Commercial Luxe" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Marques & Publicité</span>
+                  <h3 class="diary-card-heading">Spot Publicitaire de Prestige</h3>
+                </div>
+              </div>
+
+              <!-- Card 6: Clips & Divertissement -->
+              <div class="diary-card" data-index="5" data-category="clips" data-type="video">
+                <img src="assets/img/bento-5.png" alt="Clip Vidéo Musical" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Clips & Divertissement</span>
+                  <h3 class="diary-card-heading">Production Musicale & Live</h3>
+                </div>
+                <div class="diary-play-icon" aria-label="Vidéo">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+              </div>
+
+              <!-- Card 7: Expédition Cinématographique -->
+              <div class="diary-card" data-index="6" data-category="cinema" data-type="image">
+                <img src="assets/img/bento-8.png" alt="Tournage Documentaire" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Cinéma & Documentaires</span>
+                  <h3 class="diary-card-heading">Expédition & Grand Format</h3>
+                </div>
+              </div>
+
+              <!-- Card 8: Post-Production & Sound Design -->
+              <div class="diary-card" data-index="7" data-category="postprod" data-type="video">
+                <img src="assets/img/bento-12.png" alt="Suite de Post-Production" loading="lazy">
+                <div class="diary-card-gradient"></div>
+                <div class="diary-card-info">
+                  <span class="diary-card-tag">Post-Production & Audio</span>
+                  <h3 class="diary-card-heading">Étalonnage 4K HDR & Mixage</h3>
+                </div>
+                <div class="diary-play-icon" aria-label="Vidéo">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Bottom Navigation Arrows -->
+          <div class="diary-nav-wrapper">
+            <button class="diary-nav-arrow" id="diary-prev-btn" aria-label="Précédent">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            </button>
+            <button class="diary-nav-arrow" id="diary-next-btn" aria-label="Suivant">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+
         </div>
       </section>
-
-      <!-- Fullscreen Photo HD Lightbox Modal -->
-      <div class="photo-lightbox-modal" id="photo-lightbox" aria-hidden="true" role="dialog" aria-label="Agrandissement Photo HD">
-        <button class="photo-lightbox-close" id="photo-lightbox-close" aria-label="Fermer la photo">&times;</button>
-        <button class="photo-lightbox-nav photo-lightbox-prev" id="photo-lightbox-prev" aria-label="Photo précédente">&#10094;</button>
-        <button class="photo-lightbox-nav photo-lightbox-next" id="photo-lightbox-next" aria-label="Photo suivante">&#10095;</button>
-        
-        <div class="photo-lightbox-container">
-          <img id="photo-lightbox-img" src="" alt="Agrandissement Photo HD">
-          <div class="photo-lightbox-caption">
-            <span class="photo-lightbox-tag" id="photo-lightbox-tag">RED V-RAPTOR 8K</span>
-            <h3 class="photo-lightbox-title" id="photo-lightbox-title">Plateau de Tournage Dakar</h3>
-          </div>
-        </div>
-      </div>
 
       <!-- Why Choose Us Section -->
       <section id="why-choose-us" class="why-section scroll-section">
