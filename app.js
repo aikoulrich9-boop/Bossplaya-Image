@@ -295,7 +295,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const iframe = document.getElementById("lightbox-iframe");
   
   // Premium cinematography showreel video (high-end visual landscape)
-  const videoUrl = "https://player.vimeo.com/video/1010373809?autoplay=1&title=0&byline=0&portrait=0";
+  const videoUrl = "https://player.vimeo.com/video/76979871?autoplay=1&title=0&byline=0&portrait=0";
 
   if (playButton && lightbox && closeButton && iframe) {
     playButton.addEventListener("click", () => {
@@ -395,49 +395,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-  // --- 2. Portfolio Case Study Lightbox Modal Engine ---
-  const galleryCards = document.querySelectorAll(".gallery-card");
-  const caseModal = document.getElementById("project-case-modal");
-  const caseCloseBtn = document.getElementById("modal-project-close");
-  const caseIframe = document.getElementById("modal-project-iframe");
-  const caseTitle = document.getElementById("modal-project-title");
-  const caseCategory = document.getElementById("modal-project-category");
-  const caseDesc = document.getElementById("modal-project-desc");
-  const caseSpecs = document.getElementById("modal-project-specs");
 
-  if (galleryCards.length > 0 && caseModal && caseCloseBtn) {
-    galleryCards.forEach((card) => {
-      card.addEventListener("click", () => {
-        const title = card.getAttribute("data-title") || "Projet Cinématographique";
-        const category = card.getAttribute("data-category") || "PORTFOLIO";
-        const specs = card.getAttribute("data-specs") || "RED 8K • DaVinci Resolve";
-        const desc = card.getAttribute("data-desc") || "Production d'impact réalisée par Bossplaya Image.";
-        const video = card.getAttribute("data-video") || "https://player.vimeo.com/video/1010373809?autoplay=1";
-
-        if (caseTitle) caseTitle.innerText = title;
-        if (caseCategory) caseCategory.innerText = category;
-        if (caseSpecs) caseSpecs.innerText = specs;
-        if (caseDesc) caseDesc.innerText = desc;
-        if (caseIframe) caseIframe.setAttribute("src", video);
-
-        caseModal.classList.add("open");
-        caseModal.setAttribute("aria-hidden", "false");
-        if (lenis) lenis.stop();
-      });
-    });
-
-    const closeCaseModal = () => {
-      caseModal.classList.remove("open");
-      caseModal.setAttribute("aria-hidden", "true");
-      if (caseIframe) caseIframe.setAttribute("src", "");
-      if (lenis) lenis.start();
-    };
-
-    caseCloseBtn.addEventListener("click", closeCaseModal);
-    caseModal.addEventListener("click", (e) => {
-      if (e.target === caseModal) closeCaseModal();
-    });
-  }
 
   // --- 3. Interactive Proposal Form Engine ---
   const typePills = document.querySelectorAll(".type-pill");
@@ -543,25 +501,13 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     }
 
-    // Card Click Action
+    // Card Click Action (Center card if uncentered)
     diaryCards.forEach((card) => {
       card.addEventListener("click", () => {
         const cardIndex = filteredCards.indexOf(card);
-        if (cardIndex !== -1) {
-          if (cardIndex === activeIndex) {
-            const videoLightbox = document.getElementById("video-lightbox");
-            const iframe = document.getElementById("lightbox-iframe");
-            if (videoLightbox && iframe) {
-              const videoUrl = "https://player.vimeo.com/video/1010373809?autoplay=1&title=0&byline=0&portrait=0";
-              iframe.setAttribute("src", videoUrl);
-              videoLightbox.classList.add("open");
-              videoLightbox.setAttribute("aria-hidden", "false");
-              if (typeof lenis !== "undefined" && lenis) lenis.stop();
-            }
-          } else {
-            activeIndex = cardIndex;
-            updateCoverFlow();
-          }
+        if (cardIndex !== -1 && cardIndex !== activeIndex) {
+          activeIndex = cardIndex;
+          updateCoverFlow();
         }
       });
     });
@@ -631,5 +577,148 @@ document.addEventListener("DOMContentLoaded", () => {
     // Initialize
     updateCoverFlow();
     window.addEventListener("resize", updateCoverFlow);
+  }
+
+  // --- 5. Global Full Screen Image Viewer Engine ---
+  const fsModal = document.getElementById("fullscreen-image-modal");
+  const fsBackdrop = document.getElementById("fullscreen-modal-backdrop");
+  const fsCloseBtn = document.getElementById("fullscreen-modal-close");
+  const fsExpandBtn = document.getElementById("fullscreen-modal-expand");
+  const fsPrevBtn = document.getElementById("fullscreen-modal-prev");
+  const fsNextBtn = document.getElementById("fullscreen-modal-next");
+  const fsImg = document.getElementById("fullscreen-modal-img");
+  const fsCategory = document.getElementById("fullscreen-modal-category");
+  const fsTitle = document.getElementById("fullscreen-modal-title");
+  const fsDesc = document.getElementById("fullscreen-modal-desc");
+
+  if (fsModal && fsImg) {
+    let currentGalleryList = [];
+    let currentGalleryIndex = 0;
+
+    const openFullscreenViewer = (imagesList, startIndex = 0) => {
+      currentGalleryList = imagesList.filter(item => item.src);
+      currentGalleryIndex = Math.max(0, Math.min(startIndex, currentGalleryList.length - 1));
+      updateFullscreenItem();
+      fsModal.classList.add("open");
+      fsModal.setAttribute("aria-hidden", "false");
+      if (typeof lenis !== "undefined" && lenis) lenis.stop();
+    };
+
+    const updateFullscreenItem = () => {
+      if (currentGalleryList.length === 0) return;
+      const item = currentGalleryList[currentGalleryIndex];
+      fsImg.src = item.src;
+      if (fsCategory) fsCategory.innerText = item.category || "BOSSPLAYA IMAGE";
+      if (fsTitle) fsTitle.innerText = item.title || "Cliché Cinématographique";
+      if (fsDesc) fsDesc.innerText = item.desc || "";
+      if (fsPrevBtn) fsPrevBtn.style.display = currentGalleryList.length > 1 ? "flex" : "none";
+      if (fsNextBtn) fsNextBtn.style.display = currentGalleryList.length > 1 ? "flex" : "none";
+    };
+
+    const closeFullscreenViewer = () => {
+      fsModal.classList.remove("open");
+      fsModal.setAttribute("aria-hidden", "true");
+      if (fsImg) fsImg.src = "";
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      }
+      if (typeof lenis !== "undefined" && lenis) lenis.start();
+    };
+
+    if (fsCloseBtn) fsCloseBtn.addEventListener("click", closeFullscreenViewer);
+    if (fsBackdrop) fsBackdrop.addEventListener("click", closeFullscreenViewer);
+
+    if (fsPrevBtn) {
+      fsPrevBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (currentGalleryList.length === 0) return;
+        currentGalleryIndex = (currentGalleryIndex - 1 + currentGalleryList.length) % currentGalleryList.length;
+        updateFullscreenItem();
+      });
+    }
+
+    if (fsNextBtn) {
+      fsNextBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (currentGalleryList.length === 0) return;
+        currentGalleryIndex = (currentGalleryIndex + 1) % currentGalleryList.length;
+        updateFullscreenItem();
+      });
+    }
+
+    if (fsExpandBtn) {
+      fsExpandBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (!document.fullscreenElement) {
+          fsModal.requestFullscreen().catch(() => {});
+        } else {
+          document.exitFullscreen().catch(() => {});
+        }
+      });
+    }
+
+    // Keyboard navigation
+    window.addEventListener("keydown", (e) => {
+      if (!fsModal.classList.contains("open")) return;
+      if (e.key === "Escape") closeFullscreenViewer();
+      if (e.key === "ArrowLeft" && currentGalleryList.length > 1) {
+        currentGalleryIndex = (currentGalleryIndex - 1 + currentGalleryList.length) % currentGalleryList.length;
+        updateFullscreenItem();
+      }
+      if (e.key === "ArrowRight" && currentGalleryList.length > 1) {
+        currentGalleryIndex = (currentGalleryIndex + 1) % currentGalleryList.length;
+        updateFullscreenItem();
+      }
+    });
+
+    // Wire up all .gallery-card clicks
+    const allGalleryCards = Array.from(document.querySelectorAll(".gallery-card"));
+    if (allGalleryCards.length > 0) {
+      const galleryList = allGalleryCards.map((card) => {
+        const img = card.querySelector("img");
+        return {
+          src: img ? img.src : "",
+          title: card.getAttribute("data-title") || card.querySelector(".gallery-card-title")?.innerText || "Projet Cinématographique",
+          category: card.getAttribute("data-category") || "PORTFOLIO",
+          desc: card.getAttribute("data-desc") || "Production de prestige par Bossplaya Image."
+        };
+      });
+
+      allGalleryCards.forEach((card, idx) => {
+        card.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          openFullscreenViewer(galleryList, idx);
+        });
+      });
+    }
+
+    // Wire up active .diary-card clicks
+    const allDiaryCards = Array.from(document.querySelectorAll(".diary-card"));
+    if (allDiaryCards.length > 0) {
+      allDiaryCards.forEach((card) => {
+        card.addEventListener("click", (e) => {
+          const img = card.querySelector("img");
+          if (!img) return;
+          
+          // Re-evaluate list of current visible diary cards
+          const visibleDiaryCards = Array.from(document.querySelectorAll(".diary-card")).filter(c => c.style.opacity !== "0");
+          const activeCards = visibleDiaryCards.length > 0 ? visibleDiaryCards : allDiaryCards;
+          
+          const diaryList = activeCards.map((c) => {
+            const cImg = c.querySelector("img");
+            return {
+              src: cImg ? cImg.src : "",
+              title: c.querySelector(".diary-card-heading")?.innerText || "Archive Bossplaya Image",
+              category: c.querySelector(".diary-card-tag")?.innerText?.toUpperCase() || "VISUAL DIARY",
+              desc: "Photographie haute définition 8K issue des réalisations Bossplaya Image."
+            };
+          });
+
+          const itemIdx = diaryList.findIndex(item => item.src === img.src);
+          openFullscreenViewer(diaryList, itemIdx >= 0 ? itemIdx : 0);
+        });
+      });
+    }
   }
 });
